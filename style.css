@@ -1,160 +1,48 @@
-/* Configurações Globais */
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-}
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grande Final da Temporada - Mundo da Bola</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
 
-body {
-    background-color: #f4f6f8;
-    color: #333;
-    line-height: 1.6;
-}
+    <header class="header">
+        <div class="logo">
+            <h1>⚽ Mundo da Bola</h1>
+        </div>
+        <nav class="nav">
+            <ul>
+                <li><a href="index.html">Início</a></li>
+                <li><a href="index.html#noticias">Notícias</a></li>
+            </ul>
+        </nav>
+    </header>
 
-/* Cabeçalho */
-.header {
-    background-color: #1b4332;
-    color: #fff;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 1rem 5%;
-    position: sticky;
-    top: 0;
-    z-index: 1000;
-}
+    <main class="article-container">
+        <a href="index.html#noticias" class="back-link">&larr; Voltar para as notícias</a>
+        
+        <h1 class="article-title">Grande Final da Temporada: Tudo o que você precisa saber</h1>
+        
+        <p class="article-meta">Publicado em 12 de Agosto de 2026 por <strong>Redação Esportiva</strong></p>
 
-.logo h1 {
-    font-size: 1.5rem;
-}
+        <img src="https://images.unsplash.com/photo-1508098682722-e99c43a406b2?auto=format&fit=crop&w=1200&q=80" alt="Estádio de futebol lotado" class="article-image">
 
-.nav ul {
-    display: flex;
-    list-style: none;
-}
+        <div class="article-body">
+            <p>A ansiedade está no nível máximo para a grande final deste fim de semana. As duas equipes chegam após campanhas impecáveis ao longo do campeonato e prometem um espetáculo inesquecível para os adeptos.</p>
+            
+            <h2>Preparação dos Equipas</h2>
+            <p>O treinador da equipa da casa destacou em conferência de imprensa que o foco principal foi o trabalho tático defensivo para travar os contra-ataques adversários. Já os visitantes apostam na velocidade dos seus alas para surpreender desde os primeiros minutos.</p>
 
-.nav ul li {
-    margin-left: 20px;
-}
+            <h2>Expectativa de Estádio Cheio</h2>
+            <p>Todos os bilhetes foram esgotados em menos de três horas. A expetativa é de mais de 60 mil adeptos a apoiar do primeiro ao último minuto.</p>
+        </div>
+    </main>
 
-.nav ul li a {
-    color: #fff;
-    text-decoration: none;
-    font-weight: 600;
-    transition: color 0.3s;
-}
+    <footer class="footer">
+        <p>&copy; 2026 Mundo da Bola. Todos os direitos reservados.</p>
+    </footer>
 
-.nav ul li a:hover {
-    color: #52b788;
-}
-
-/* Hero Section (Banner) */
-.hero {
-    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), 
-                url('https://images.unsplash.com/photo-1522778119026-d647f0596c20?auto=format&fit=crop&w=1200&q=80') center/cover no-repeat;
-    height: 60vh;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    text-align: center;
-    color: #fff;
-    padding: 0 20px;
-}
-
-.hero-content h2 {
-    font-size: 2.5rem;
-    margin-bottom: 15px;
-}
-
-.hero-content p {
-    font-size: 1.2rem;
-    margin-bottom: 25px;
-}
-
-.btn {
-    display: inline-block;
-    background-color: #2d6a4f;
-    color: #fff;
-    padding: 12px 25px;
-    text-decoration: none;
-    border-radius: 5px;
-    font-weight: bold;
-    transition: background 0.3s;
-}
-
-.btn:hover {
-    background-color: #52b788;
-}
-
-/* Seção de Notícias */
-.news-section {
-    padding: 50px 5%;
-    max-width: 1200px;
-    margin: 0 auto;
-}
-
-.news-section h2 {
-    text-align: center;
-    font-size: 2rem;
-    margin-bottom: 30px;
-    color: #1b4332;
-}
-
-.news-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-    gap: 25px;
-}
-
-.card {
-    background: #fff;
-    border-radius: 8px;
-    overflow: hidden;
-    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
-    transition: transform 0.3s;
-}
-
-.card:hover {
-    transform: translateY(-5px);
-}
-
-.card img {
-    width: 100%;
-    height: 200px;
-    object-fit: cover;
-}
-
-.card-content {
-    padding: 20px;
-}
-
-.card-content h3 {
-    margin-bottom: 10px;
-    color: #1b4332;
-}
-
-.card-content p {
-    color: #666;
-    font-size: 0.95rem;
-    margin-bottom: 15px;
-}
-
-.read-more {
-    color: #2d6a4f;
-    text-decoration: none;
-    font-weight: bold;
-}
-
-.read-more:hover {
-    text-decoration: underline;
-}
-
-/* Rodapé */
-.footer {
-    background-color: #081c15;
-    color: #aaa;
-    text-align: center;
-    padding: 20px;
-    margin-top: 40px;
-}
+</body>
+</html>
